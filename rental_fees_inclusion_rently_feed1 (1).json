@@ -1,0 +1,1971 @@
+[
+  {
+    "tag": 740,
+    "heading": "Fantastic newly Renovated 2bd/2ba home Must move in by June 30 *1/2 Month FREE",
+    "type": 1,
+    "address": "3450 Kingswood St Thousand Oaks, 91362",
+    "rent": 875,
+    "deposit": 2000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "pets": "",
+    "size": 1426,
+    "description": "Cute home just south of Atlanta with spacious rooms and huge yard and hardwood floors!",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "123456",
+    "lockbox_instruction": null,
+    "market_id": "Columbia",
+    "prelease": false,
+    "active": true,
+    "agent_email": "json@email.com",
+    "agent_phone": "123-456-7890",
+    "application_url": "https://example.com/apply",
+    "available_date": {
+      "year": 2019,
+      "month": 7,
+      "day": 9
+    },
+    "video_url": "https://example.com/video",
+    "special_offer": true,
+    "special_offer_description": "Check out this special offer",
+    "special_offer_end_date": "2024-12-26",
+    "amenities": [
+      "deck",
+      "microwave",
+      "water",
+      "My Amenity"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "administration_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "usage_based",
+          "price": null,
+          "price_max": null
+        },
+        "frequency": "monthly",
+        "refund": "refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "bird_rent",
+        "fee_name": "sarava Water Fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "situational"
+      }
+    ]
+  },
+  {
+    "tag": 124,
+    "heading": "Spacious 3bd/2.5ba family home with large yard",
+    "type": 1,
+    "address": "228 Creek Cove Dr Dallas, TX 75217",
+    "rent": 1500,
+    "deposit": 1500,
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "pets": "No",
+    "size": 1800,
+    "description": "Lovely family home with a big backyard, perfect for entertaining. Close to schools and parks.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "654321",
+    "lockbox_instruction": "Call agent for code",
+    "market_id": "Springfield",
+    "prelease": false,
+    "active": true,
+    "agent_email": "agent@email.com",
+    "agent_phone": "987-654-3210",
+    "application_url": "https://example.com/apply2",
+    "available_date": {
+      "year": 2025,
+      "month": 9,
+      "day": 1
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "dishwasher",
+      "washer/dryer hookups",
+      "fenced yard",
+      "Test amenity",
+      "test amenity"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "application_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.82397,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_screening_fee",
+        "fee_name": "Pet Screening Fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 25.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "application_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 212.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 110,
+    "heading": "Cozy 1bd/1ba apartment in vibrant downtown",
+    "type": 1,
+    "address": "789 Pine Street, Metropolis, 10001",
+    "rent": 1200,
+    "deposit": 1200,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "pets": "Yes",
+    "size": 750,
+    "description": "Modern apartment with city views, close to public transport and entertainment.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "789012",
+    "lockbox_instruction": null,
+    "market_id": "Metropolis",
+    "prelease": false,
+    "active": true,
+    "agent_email": "urbanagent@email.com",
+    "agent_phone": "555-123-4567",
+    "application_url": "https://example.com/apply3",
+    "available_date": {
+      "year": 2025,
+      "month": 8,
+      "day": 15
+    },
+    "video_url": null,
+    "special_offer": true,
+    "special_offer_description": "First month 50% off!",
+    "special_offer_end_date": "2025-08-31",
+    "amenities": [
+      "gym",
+      "rooftop access",
+      "in-unit laundry"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "pet_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 30.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "parking_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 100.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 118,
+    "heading": "Charming 2bd/1ba cottage with garden access",
+    "type": 1,
+    "address": "456 98765 Lane, Countryside, 90210",
+    "rent": 1000,
+    "deposit": 1000,  
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "size": 900,
+    "description": "Quaint cottage surrounded by lush greenery. Perfect for nature lovers.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "345678",
+    "lockbox_instruction": null,
+    "market_id": "Countryside",
+    "prelease": false,
+    "active": true,
+    "agent_email": "cottageagent@email.com",
+    "agent_phone": "111-222-3333",
+    "application_url": "https://example.com/apply4",
+    "available_date": {
+      "year": 2025,
+      "month": 9,
+      "day": 1
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "garden",
+      "fireplace",
+      "hardwood floors"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "lawn_maintenance_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "dog_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "range",
+          "price": 40.0,
+          "price_max": 110.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "custom_fee",
+        "fee_name": "arun parma",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 40.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 127,
+    "heading": "Luxury penthouse with panoramic city views",
+    "type": 1,
+    "address": "100 High Rise, Skyline City, 90001",
+    "rent": 5000,
+    "deposit": 5000,
+    "bedrooms": 4,
+    "bathrooms": 3.5,
+    "pets": "null",
+    "size": 2500,
+    "description": "Exclusive living with top-tier amenities and breathtaking views.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "987654",
+    "lockbox_instruction": "Contact agent for private viewing",
+    "market_id": "Skyline City",
+    "prelease": false,
+    "active": true,
+    "agent_email": "luxuryagent@email.com",
+    "agent_phone": "999-888-7777",
+    "application_url": "https://example.com/apply5",
+    "available_date": {
+      "year": 2025,
+      "month": 10,
+      "day": 1
+    },
+    "video_url": "https://example.com/luxuryvideo",
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "private elevator",
+      "concierge service",
+      "pool",
+      "gym"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "hoa_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 200.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "valet_trash_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 30.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 128,
+    "heading": "Renovated Studio Apt with modern finishes",
+    "type": 1,
+    "address": "210 Urban Street, Downtown, 10002",
+    "rent": 950,
+    "deposit": 950,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "pets": "Yes",
+    "size": 500,
+    "description": "Sleek and compact studio perfect for city living.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "112233",
+    "lockbox_instruction": null,
+    "market_id": "Downtown",
+    "prelease": false,
+    "active": true,
+    "agent_email": "urbanliving@email.com",
+    "agent_phone": "444-555-6666",
+    "application_url": "https://example.com/apply6",
+    "available_date": {
+      "year": 2025,
+      "month": 8,
+      "day": 1
+    },
+    "video_url": null,
+    "special_offer": true,
+    "special_offer_description": "Reduced security deposit!",
+    "special_offer_end_date": "2025-08-15",
+    "amenities": [
+      "stainless steel appliances",
+      "hardwood floors"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "utilities_monthly_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 75.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cat_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 25.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 129,
+    "heading": "Spacious Townhome 4bd/3ba with two-car garage",
+    "type": 1,
+    "address": "876 Summit Drive, Hilltop, 30303",
+    "rent": 2200,
+    "deposit": 2200,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "pets": "Yes",
+    "size": 2000,
+    "description": "Large townhome with ample space, great for families. Attached garage for convenience.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "998877",
+    "lockbox_instruction": null,
+    "market_id": "Hilltop",
+    "prelease": false,
+    "active": true,
+    "agent_email": "townhomeagent@email.com",
+    "agent_phone": "777-666-5555",
+    "application_url": "https://example.com/apply7",
+    "available_date": {
+      "year": 2025,
+      "month": 9,
+      "day": 15
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "garage",
+      "patio",
+      "community pool"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "electricity_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 300.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "administration_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "administration_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 130,
+    "heading": "Modern Loft with exposed brick and high ceilings",
+    "type": 1,
+    "address": "543 Industrial Way, Arts District, 90013",
+    "rent": 1800,
+    "deposit": 1800,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "pets": "Yes",
+    "size": 1100,
+    "description": "Unique loft apartment with a trendy industrial feel. Perfect for artists.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "223344",
+    "lockbox_instruction": null,
+    "market_id": "Arts District",
+    "prelease": false,
+    "active": true,
+    "agent_email": "loftliving@email.com",
+    "agent_phone": "333-222-1111",
+    "application_url": "https://example.com/apply8",
+    "available_date": {
+      "year": 2025,
+      "month": 8,
+      "day": 10
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "exposed brick",
+      "high ceilings",
+      "city views",
+      "Rently Amenity",
+      "Rently amenity"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "internet_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 60.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "dog_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 500.0,
+          "price_max": 0.0
+        },
+        "frequency": "one_time",
+        "refund": "refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 131,
+    "heading": "Lakefront Home 3bd/2ba with private dock",
+    "type": 1,
+    "address": "900 Lakeside Drive, Lakeview, 32101",
+    "rent": 2500,
+    "deposit": 2500,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "pets": "Yes",
+    "size": 1900,
+    "description": "Beautiful lakefront property with direct water access. Ideal for outdoor enthusiasts.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "556677",
+    "lockbox_instruction": null,
+    "market_id": "Lakeview",
+    "prelease": false,
+    "active": true,
+    "agent_email": "lakehome@email.com",
+    "agent_phone": "888-999-0000",
+    "application_url": "https://example.com/apply9",
+    "available_date": {
+      "year": 2025,
+      "month": 10,
+      "day": 1
+    },
+    "video_url": "https://example.com/lakevideo",
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "private dock",
+      "lake access",
+      "spacious deck"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "water_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 40.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 150.0,
+          "price_max": 0.0
+        },
+        "frequency": "one_time",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 132,
+    "heading": "Executive Condo 2bd/2ba in prime location",
+    "type": 1,
+    "address": "777 Executive Blvd, Business District, 01234",
+    "rent": 2000,
+    "deposit": 2000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "pets": "No",
+    "size": 1300,
+    "description": "High-end condo with upscale finishes, perfect for professionals. Walk to work!",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "334455",
+    "lockbox_instruction": null,
+    "market_id": "Business District",
+    "prelease": false,
+    "active": true,
+    "agent_email": "execcondo@email.com",
+    "agent_phone": "222-333-4444",
+    "application_url": "https://example.com/apply10",
+    "available_date": {
+      "year": 2025,
+      "month": 9,
+      "day": 5
+    },
+    "video_url": null,
+    "special_offer": true,
+    "special_offer_description": "First two weeks free!",
+    "special_offer_end_date": "2025-09-19",
+    "amenities": [
+      "gym",
+      "covered parking",
+      "balcony"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "cable_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 80.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "covered_parking_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 75.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 133,
+    "heading": "Family-Friendly Home with large backyard in Quiet Neighborhood",
+    "type": 1,
+    "address": "1122 Serene Lane, Suburbia, 54321",
+    "rent": 1700,
+    "deposit": 1700,
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "pets": "Yes",
+    "size": 2100,
+    "description": "Perfect home for a growing family. Large fenced backyard, close to top-rated schools.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "667788",
+    "lockbox_instruction": null,
+    "market_id": "Suburbia",
+    "prelease": false,
+    "active": true,
+    "agent_email": "familyhome@email.com",
+    "agent_phone": "000-111-2222",
+    "application_url": "https://example.com/apply11",
+    "available_date": {
+      "year": 2025,
+      "month": 9,
+      "day": 20
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "fenced yard",
+      "two-car garage",
+      "central AC"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "pest_control_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 20.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "non_refundable_pet_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 250.0,
+          "price_max": 0.0
+        },
+        "frequency": "one_time",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 134,
+    "heading": "Quaint Studio in Historic District, Walk to Cafes",
+    "type": 1,
+    "address": "3344 Old Town Rd, Historicville, 67890",
+    "rent": 850,
+    "deposit": 850,
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "pets": "No",
+    "size": 450,
+    "description": "Charming studio apartment in a beautiful historic building. Steps away from local shops and eateries.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "445566",
+    "lockbox_instruction": null,
+    "market_id": "Historicville",
+    "prelease": false,
+    "active": true,
+    "agent_email": "historicrentals@email.com",
+    "agent_phone": "555-444-3333",
+    "application_url": "https://example.com/apply12",
+    "available_date": {
+      "year": 2025,
+      "month": 8,
+      "day": 25
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "historic charm",
+      "walkable location",
+      "original hardwood"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "gas_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 35.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cleaning_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 100.0,
+          "price_max": 0.0
+        },
+        "frequency": "one_time",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 135,
+    "heading": "Brand New 2bd/2ba Condo with Community Amenities",
+    "type": 1,
+    "address": "5566 New Development Way, Modern City, 78901",
+    "rent": 1900,
+    "deposit": 1900,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "pets": "Yes",
+    "size": 1200,
+    "description": "Be the first to live in this new construction condo! Access to pool, gym, and clubhouse.",
+    "images": [
+    ],
+    "lockbox": "778899",
+    "lockbox_instruction": null,
+    "market_id": "Modern City",
+    "prelease": true,
+    "active": true,
+    "agent_email": "newhomes@email.com",
+    "agent_phone": "999-000-1111",
+    "application_url": "https://example.com/apply13",
+    "available_date": {
+      "year": 2026,
+      "month": 1,
+      "day": 1
+    },
+    "video_url": "https://example.com/newcondovideo",
+    "special_offer": true,
+    "special_offer_description": "First month free for leases signed by 10/31!",
+    "special_offer_end_date": "2025-10-31",
+    "amenities": [
+      "community pool",
+      "fitness center",
+      "clubhouse",
+      "new construction"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "hoa_amenity_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 100.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 30.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 136,
+    "heading": "Spacious 5bd/3.5ba Executive Home with Office",
+    "type": 1,
+    "address": "1000 Grande Estate, Elite Hills, 00001",
+    "rent": 3500,
+    "deposit": 3500,
+    "bedrooms": 5,
+    "bathrooms": 3.5,
+    "pets": "Yes",
+    "size": 3000,
+    "description": "Luxurious executive home with dedicated office space. Perfect for remote work and large families.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "889900",
+    "lockbox_instruction": "Agent must accompany",
+    "market_id": "Elite Hills",
+    "prelease": false,
+    "active": true,
+    "agent_email": "eliteagent@email.com",
+    "agent_phone": "123-987-6543",
+    "application_url": "https://example.com/apply14",
+    "available_date": {
+      "year": 2025,
+      "month": 11,
+      "day": 1
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "home office",
+      "gourmet kitchen",
+      "three-car garage",
+      "large yard"
+    ]
+  },
+  {
+    "tag": 137,
+    "heading": "Cozy 1bd/1ba Bungalow near University Campus",
+    "type": 1,
+    "address": "123 Academic Ave, University Town, 98765",
+    "rent": 900,
+    "deposit": 900,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "pets": "No",
+    "size": 600,
+    "description": "Perfect for students! Walk to classes and campus amenities. Quiet neighborhood.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "101112",
+    "lockbox_instruction": null,
+    "market_id": "University Town",
+    "prelease": false,
+    "active": true,
+    "agent_email": "studentrentals@email.com",
+    "agent_phone": "876-543-2109",
+    "application_url": "https://example.com/apply15",
+    "available_date": {
+      "year": 2025,
+      "month": 8,
+      "day": 1
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "close to campus",
+      "quiet street",
+      "small yard"
+    ],
+    "rental_fees": [
+      {
+        "fee_type": "electricity_fee",
+        "per_item": false,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 50.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "bird_rent",
+        "per_item": false,
+        "price_type": {
+          "type": "percentage",
+          "price": 10.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "custom_fee",
+        "fee_name": "bird_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 100.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "custom_fee",
+        "fee_name": "BIRD RENT",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 500.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "custom_fee",
+        "fee_name": "FAKE LISTING",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  },
+  {
+    "tag": 138,
+    "heading": "Historic Brownstone 3bd/2.5ba with Original Details",
+    "type": 1,
+    "address": "456 Heritage Row, Old City, 11223",
+    "rent": 2800,
+    "deposit": 2800,
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "pets": "No",
+    "size": 1700,
+    "description": "Step back in time with this beautifully preserved brownstone. Original crown molding and fireplaces.",
+    "images": [
+      "https://d2za1aptzht3l1.cloudfront.net/assets/logo-551ea1ae3d34727908abb39e4b500460.png"
+    ],
+    "lockbox": "131415",
+    "lockbox_instruction": "Call agent for access",
+    "market_id": "Old City",
+    "prelease": false,
+    "active": true,
+    "agent_email": "historicproperties@email.com",
+    "agent_phone": "321-654-9870",
+    "application_url": "https://example.com/apply16",
+    "available_date": {
+      "year": 2025,
+      "month": 10,
+      "day": 15
+    },
+    "video_url": null,
+    "special_offer": false,
+    "special_offer_description": null,
+    "special_offer_end_date": null,
+    "amenities": [
+      "historic architecture",
+      "original details",
+      "hardwood floors"
+    ],
+    "rental_fees": [
+          {
+        "fee_type": "administration_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "air_filter_delivery_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "application_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "application_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 500.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "bird_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "bird_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "broker_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cable_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "carport_parking_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cat_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cat_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "cleaning_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "covered_parking_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "credit_check_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "dog_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "dog_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "early_termination_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "electricity_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "ev_charging_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "fence_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "fish_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "fish_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "garage_parking_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "garbage_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "gas_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "gym_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "heating_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "hoa_amenity_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "hoa_application_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "hoa_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "holding_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "holding_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "insufficient_funds_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "internet_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "last_months_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "late_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "lawn_maintenance_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "lease_processing_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "month_to_month_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "non_refundable_pet_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "package_delivery_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "parking_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pest_control_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pet_screening_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "pool_maintenance_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "remote_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "renters_insurance_compliance_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "renters_insurance_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "reptile_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "reptile_rent",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "risk_premium_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "security_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "security_deposit_alternative",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "septic_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "sewer_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "short_term_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "smart_home_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "smart_lock_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "solar_home_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "storage_locker_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "stormwater_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "surface_lot_parking_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "technology_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "tenant_deposit",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "utilities_admin_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "utilities_close_account_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "utilities_monthly_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "utilities_setup_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "valet_trash_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "water_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "water_sewer_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      },
+      {
+        "fee_type": "water_sewer_garbage_fee",
+        "per_item": true,
+        "price_type": {
+          "type": "flat_fee",
+          "price": 5.0,
+          "price_max": 0.0
+        },
+        "frequency": "monthly",
+        "refund": "non_refundable",
+        "requirement": "optional"
+      }
+    ]
+  }
+]
