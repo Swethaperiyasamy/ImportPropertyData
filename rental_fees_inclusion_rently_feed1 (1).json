@@ -1,13 +1,13 @@
 [
   {
     "active": false,
-    "address": "4320 Suntane Circle, Del City, OK 73115",
+    "address": "1096 Shire Dr, Antioch, TN, 37013",
     "amenities": [],
     "application_url": "https://www.msrenewal.com/home/4320-suntane-circle/a1pVH000001zVU4YAM/apply",
     "bathrooms": 3,
     "bedrooms": 2,
     "description": "Beautiful, pet-friendly home coming soon!",
-    "heading": "VALID SINGLE TERM",
+    "heading": "VALID SINGLE TERM12",
     "images": [
       "https://amherst-prod.imgix.net/images/syndication/Available Soon_2048x1536.jpg"
     ],
@@ -17,22 +17,22 @@
     "pets": "Yes",
     "prelease": true,
     "rent": 1420,
+    "deposit": 2000,
     "rental_fees": [],
     "lease_terms": [
       {
         "term": "6",
-        "price": "100.00",
+        "price": "0",
         "deposit": "50.00"
-      }
+      },
       {
-        "term": "6",
-        "price": "1000.00",
-        "deposit": "50.00"
+        "term": "9",
+        "price": "200.00",
+        "deposit": "500.00"
       }
-      
     ],
     "special_offer": false,
-    "tag": "TEST_VALID_SINGLE",
+    "tag": "TEST_VALID_SINGhLE99",
     "type": 1,
     "webUrl": "https://example.com",
     "min_credit_score": 220,
@@ -47,7 +47,7 @@
   },
   {
     "active": false,
-    "address": "Test Address 2",
+    "address": "2535 Abner Pl NW, Atlanta, GA 30318",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -60,28 +60,26 @@
     "market_id": "Oklahoma City",
     "pets": "Yes",
     "prelease": true,
-    "rent": 1500,
     "rental_fees": [],
     "lease_terms": [
       {
         "term": "6",
-        "price": "100.00",
         "deposit": "50.00"
       },
       {
-        "term": "18",
-        "price": "400.00",
-        "deposit": "200.00"
+        "term": "1",
+        "price": "200.00",
+        "deposit": "50.00"
       }
     ],
     "special_offer": false,
-    "tag": "TEST_VALID_TWO",
+    "tag": "TEST_VALID_TWO99",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 3",
+    "address": "1142 Arborhill Dr, Woodstock, GA 30189",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -98,24 +96,24 @@
     "rental_fees": [],
     "lease_terms": [
       {
-        "term": "3",
+        "term": "1",
         "price": "100",
         "deposit": "50"
       },
       {
         "term": "6",
-        "price": "100",
+        "price": "10001223.99",
         "deposit": "100"
       }
     ],
     "special_offer": false,
-    "tag": "TEST_MAX_TWO",
+    "tag": "TEST_MAX_TWO99",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 4",
+    "address": "216 Elmbrook Ln, Canton, GA 30114",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -132,19 +130,23 @@
     "rental_fees": [],
     "lease_terms": [
       {
-        "term": "12",
+        "term": "9",
+        "price": "1200"
+      },
+      {
+        "term": "1",
         "price": "1200",
-        "deposit": "500"
+        "deposit": "1200"
       }
     ],
     "special_offer": false,
-    "tag": "TEST_SKIP_12",
+    "tag": "TEST_SKIP_1200",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 5",
+    "address": "303 Augusta Woods Dr, Villa Rica, GA 30180",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -161,19 +163,24 @@
     "rental_fees": [],
     "lease_terms": [
       {
-        "term": "5",
-        "price": "100",
+        "term": "7",
+        "price": "100.909",
+        "deposit": "50"
+      },
+      {
+        "term": "9",
+        "price": "16565766.99",
         "deposit": "50"
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_TERM",
+    "tag": "TEST_INVALID_TERM99",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 6",
+    "address": "7241 Deering Ct, Douglasville, GA 30134",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -193,16 +200,21 @@
         "term": "6",
         "price": "abc",
         "deposit": "50"
+      },
+      {
+        "term": "9",
+        "price": "",
+        "deposit": "50"
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_PRICE",
+    "tag": "TEST_INVALID_PRIC22",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 7",
+    "address": "4912 Lightwood Ct NW, Acworth, GA 30102",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -225,13 +237,13 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_DEPOSIT",
+    "tag": "TEST_INVALID_DEPOSIT123",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 8",
+    "address": "4912 Lightwood Ct NW, Acworth, GA 30102",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -248,13 +260,13 @@
     "rental_fees": [],
     "lease_terms": [],
     "special_offer": false,
-    "tag": "TEST_EMPTY_NODE",
+    "tag": "TEST_EMPTY_NODE3",
     "type": 1,
     "webUrl": "https://example.com"
   },
   {
     "active": false,
-    "address": "Test Address 9",
+    "address": "5574 Oak Grove Dr, Acworth, GA 30102",
     "amenities": [],
     "application_url": "https://example.com",
     "bathrooms": 2,
@@ -269,8 +281,44 @@
     "prelease": true,
     "rent": 1500,
     "rental_fees": [],
+    "lease_terms": [
+      {
+        "term": "9",
+        "price": "200",
+        "deposit": "0"
+      }
+    ],
     "special_offer": false,
-    "tag": "NO_NODE",
+    "tag": "NO_NOD99",
+    "type": 1,
+    "webUrl": "https://example.com"
+  },
+  {
+    "active": false,
+    "address": "1528 Wembley Drive, Douglasville, GA 30134",
+    "amenities": [],
+    "application_url": "https://example.com",
+    "bathrooms": 2,
+    "bedrooms": 3,
+    "description": "NO LEASE TERMS SHOULD CLEAR DB",
+    "heading": "NO NODE TEST",
+    "images": [],
+    "lockbox": null,
+    "lockbox_instruction": "",
+    "market_id": "Oklahoma City",
+    "pets": "Yes",
+    "prelease": true,
+    "rent": 1500,
+    "rental_fees": [],
+    "lease_terms": [
+      {
+        "term": "9",
+        "price": "200",
+        "deposit": "0"
+      }
+    ],
+    "special_offer": false,
+    "tag": "NO_NOD99",
     "type": 1,
     "webUrl": "https://example.com"
   }
