@@ -32,7 +32,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_VALID_SINGhLE99",
+    "tag": "TEST_VALID7887",
     "type": 1,
     "webUrl": "https://example.com",
     "min_credit_score": 220,
@@ -73,7 +73,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_VALID_TWO99",
+    "tag": "TEST_TWO99",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -107,7 +107,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_MAX_TWO99",
+    "tag": "TEST_MAX_T99",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -140,7 +140,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_SKIP_1200",
+    "tag": "TEST_SKIP_00",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -174,7 +174,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_TERM99",
+    "tag": "TEST_IALID_TERM99",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -208,7 +208,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_PRIC22",
+    "tag": "TEST_INVALID_22",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -237,7 +237,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "TEST_INVALID_DEPOSIT123",
+    "tag": "TEST_INVALID_OSIT123",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -289,7 +289,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "NO_NOD99",
+    "tag": "NO_N99",
     "type": 1,
     "webUrl": "https://example.com"
   },
@@ -318,7 +318,7 @@
       }
     ],
     "special_offer": false,
-    "tag": "NO_NOD99",
+    "tag": "NO_D99",
     "type": 1,
     "webUrl": "https://example.com"
   }
